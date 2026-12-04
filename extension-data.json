@@ -161,6 +161,16 @@
     "latest_update": "2024-05-01 16:30:19"
   },
   {
+    "name": "slowlyo/owl-sku",
+    "description": "SKU 扩展",
+    "url": "https://packagist.org/packages/slowlyo/owl-sku",
+    "repository": "https://github.com/slowlyo/owl-sku",
+    "downloads": 59,
+    "favers": 1,
+    "last_version": "v0.1.4",
+    "latest_update": "2024-05-15 13:57:36"
+  },
+  {
     "name": "muyilongh/owl-wechat-user",
     "description": "OwlAdmin扩展: 微信用户管理, 包含微信小程序登录, 后台会员管理",
     "url": "https://packagist.org/packages/muyilongh/owl-wechat-user",
@@ -169,16 +179,6 @@
     "favers": 0,
     "last_version": "v1.0.5",
     "latest_update": "2024-09-28 11:52:40"
-  },
-  {
-    "name": "slowlyo/owl-sku",
-    "description": "SKU 扩展",
-    "url": "https://packagist.org/packages/slowlyo/owl-sku",
-    "repository": "https://github.com/slowlyo/owl-sku",
-    "downloads": 55,
-    "favers": 1,
-    "last_version": "v0.1.4",
-    "latest_update": "2024-05-15 13:57:36"
   },
   {
     "name": "hyperf-plus/ai-helper",
