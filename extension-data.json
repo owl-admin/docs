@@ -23,7 +23,7 @@
     "name": "slowlyo/owl-amis-json-parse",
     "description": "将 amis 的 json 结构转换为 OwlAdmin 代码",
     "url": "https://packagist.org/packages/slowlyo/owl-amis-json-parse",
-    "repository": "https://github.com/Slowlyo/owl-amis-json-parse",
+    "repository": "https://github.com/owl-admin/amis-json-parse",
     "downloads": 811,
     "favers": 0,
     "last_version": "v1.1.4",
@@ -94,7 +94,7 @@
     "description": "常用组件合集",
     "url": "https://packagist.org/packages/owl-admin/components",
     "repository": "https://github.com/owl-admin/components",
-    "downloads": 154,
+    "downloads": 155,
     "favers": 2,
     "last_version": "v0.2.1",
     "latest_update": "2024-07-05 21:35:37"
